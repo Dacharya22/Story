@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Story</title>
+  <style>
+    .slideshow {
+      position: relative;
+      width: 600px;
+      height: 400px;
+      margin: auto;
+      overflow: hidden;
+      font-family: sans-serif;
+      
+    }
+
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      color: white;
+      animation: fade 30s infinite;
+    }
+
+    .slide h2 {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 1.5rem;
+    }
+
+   
+    .slide:nth-child(1) {
+      background: url('img1.jpg') no-repeat center/cover;
+      animation-delay: 0s;
+    }
+
+    .slide:nth-child(2) {
+      background: url('img2.jpg') no-repeat center/cover;
+      animation-delay: 4.29s;
+    }
+
+    .slide:nth-child(3) {
+      background: url('img3.jpg') no-repeat center/cover;
+      animation-delay: 8.58s;
+    }
+
+    .slide:nth-child(4) {
+      background: url('img4.jpg') no-repeat center/cover;
+      animation-delay: 12.87s;
+    }
+
+    .slide:nth-child(5) {
+      background: url('img5.jpg') no-repeat center/cover;
+      animation-delay: 17.16s;
+    }
+
+    .slide:nth-child(6) {
+      background: url('img6.jpg') no-repeat center/cover;
+      animation-delay: 21.45s;
+    }
+
+    .slide:nth-child(7) {
+      background: url('img7.jpg') no-repeat center/cover;
+      animation-delay: 25.74s;
+    }
+
+    @keyframes fade {
+      0%   { opacity: 0; }
+      6%   { opacity: 1; }
+      14%  { opacity: 1; }
+      20%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+<div class="slideshow">
+    <div class="slide"><img src="j.jpg" height="300px"><h2>Hii I am darshna<br>After a long hours of journey..</h2></div>
+    <div class="slide"><img src="tired.jpg" height="300px"><h2>I felt on to bed without taking out my shoes and clothes.</h2></div>
+    <div class="slide"><img src="sleep.jpg" height="300px"> <h2>Such a relief my body said then i went a deep sleep..</h2></div>
+    <div class="slide"><img src="alarm.jpg" height="300px"><h2>It around 8:30pm door will ran..</h2></div>
+    <div class="slide"><img src="up.jpg" height="300px"><h2>I suddently wokeup may be after </h2></div>
+    <div class="slide"><img src="mind.jpg" height="300px"><h2>such a happy journey and a good sleep my conscious mind was fresh</h2></div>
+    <div class="slide"><img src="ring.jpg" height="300px"><h2>I rush open the door as the bell was continously ringing.</h2></div>
+  </div>
+  
+
+</body>
+</html>
